@@ -4,7 +4,7 @@ I am an **Artificial Intelligence & Machine Learning student** at B.N.M Institut
 
 - 🔭 **I’m currently working on:** NLP and GenAI projects.
 - 🌱 **I’m currently learning:** Deep Learning and Agentic AI.
-- 📫 **How to reach me:** [Instagram](https://instagram.com/padmii.rao) | [LeetCode](https://leetcode.com/padminirao27)
+- 📫 **How to reach me:** [Instagram](https://instagram.com/padmii.rao__) | [LeetCode](https://leetcode.com/padminirao27) | [Linkedin](https://www.linkedin.com/in/padmini-rao-b-351661303?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
 - ⚡ **Pronouns:** She/Her
 
 ### 🛠️ Languages and Tools
